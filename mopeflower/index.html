@@ -1,0 +1,153 @@
+<html>
+	<head>
+		<title>
+			html工具
+		</title>
+	</head>
+	<body>
+		<!-- 基本 -->
+		<h1>
+			標題長這樣
+		</h1>
+		<p>
+			每個 p 代表新的一行<br />br 的用途是可以強制換行(行距較小)
+		</p>
+
+
+		<!-- 單純的文字樣式 -->
+		<div>
+			<h2>單純的文字樣式</h2>
+			<hr />
+			<p>
+				<!--建議少用，用CSS換掉-->
+				b <b>粗體</b><br />
+				i <i>斜體</i><br />
+				u <u>底線</u><br />
+				sup <sup>上標</sup><br />
+				sub <sub>下標</sub><br />
+			</p>
+		</div>
+
+		<!-- 有意義的文字樣式(無障礙) -->
+		<div>
+			<h2>有意義的文字樣式(無障礙)</h2>
+			<hr />
+			<p>
+				strong <strong>強調重要的東西</strong><br />
+				em <em>強調重要的語氣</em><br />
+				s <s>不正確</s><br />
+				del <del>完成</del><br />
+				ins <ins>新東西</ins><br />
+			</p>
+		</div>
+		
+		<!-- 資訊 -->
+		<div>
+			<h2>資訊</h2>
+			<hr />
+
+			<!-- 引用 -->
+  			<div>
+				<blockquote>
+    				<p>
+						引用了某句話
+					</p>
+  				</blockquote>
+				<p>
+					某人在<cite>某本書</cite>說:<q>某句話</q>
+				</p>
+			</div>
+
+			<!-- 定義 -->		
+			<div>
+				<p>
+					<dfn id="def-abbr">
+						<abbr title="abbreviation">
+							abbr
+						</abbr>
+					</dfn> 
+					定義內容
+				</p>
+				<p>
+					可以用 <a href="#def-abbr">a</a> 跳回去
+				</p>
+			</div>
+
+			<!-- 列表 -->
+			<div>
+				<ol>
+					<li>項目一</li>
+					<li>項目二</li>
+				</ol>
+				<ul>
+					<li>重點</li>
+					<li>重點</li>
+				</ul>
+				<dl>
+					<dt>觀念</dt>
+						<dd>說明</dd>
+				</dl>
+			</div>
+
+			<!-- 表格 -->
+			<div>
+				<table>
+					<thead>
+						<tr>
+							<th></th>
+							<th scope=""col>欄標一</th>
+							<th scope=""col>欄標二</th>
+							<th scope=""col>欄標三</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row">列標一</th>
+							<td>一資1</td>
+							<td>一資2</td>
+							<td rowspan="2">一資3</td>
+						</tr>
+						<tr>
+							<th scope="row">列標二</th>
+							<td colspan="2">二資</td>
+
+						</tr>
+					</tbody>
+					<tfoot>
+						<td></td>
+						<td>一資1+二資</td>
+						<td>一資2+二資</td>
+						<td>一資3</td>
+					</tfoot>
+				</table>
+			</div>
+
+		</div>
+		
+		<!-- 交互 -->
+		<div>
+			<h2>交互</h2>
+			<hr />
+			<ul>
+				<li><a href="https://submachineflower.github.io/" target="_blank">主頁(新分頁開啟)</a></li>
+				<li><a href="atest.html" id="back">站內連結</a></li>
+			</ul>
+		</div>
+
+		<!-- 圖像 -->
+		<div>
+			<h2>圖像</h2>
+			<hr />
+			<figure>
+				<img src="images/lunasia.jpg" title="LUNASIAISWATCHINGYOU" alt="只是替代文字">
+				<figcaption>Look</figcaption>
+			</figure>
+		</div>
+
+		<hr />
+		<address>
+			<p>聯絡資訊</p>
+			<p><a href="mailto:test@example.com">mail</a></p>
+		</address>
+	</body>
+</html>
